@@ -1,0 +1,413 @@
+[
+    {
+        "type": "Brute Force Attack",
+        "ip": "192.168.1.10",
+        "user": "admin",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.14.23.9",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.14.23.9",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "85.14.23.9",
+        "user": "guest",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.14.23.9",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.14.23.9",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Unauthorized Admin Access",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Critical",
+        "risk_score": 4
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious File Deletion",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "192.168.1.8",
+        "user": "karan",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.111.22.1",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "ritim",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "ritim",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "ritim",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "85.99.12.45",
+        "user": "ritim",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "ritim",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "ritim",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious File Deletion",
+        "ip": "192.168.1.8",
+        "user": "karan",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.14.23.9",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Unauthorized Admin Access",
+        "ip": "192.168.1.5",
+        "user": "ritim",
+        "severity": "Critical",
+        "risk_score": 4
+    },
+    {
+        "type": "Suspicious File Deletion",
+        "ip": "192.168.1.5",
+        "user": "ritim",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "neha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.14.23.9",
+        "user": "sneha",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "ritim",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Brute Force Attack",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.99.12.45",
+        "user": "admin",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "85.12.99.2",
+        "user": "aman",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "karan",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Suspicious File Deletion",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "High",
+        "risk_score": 3
+    },
+    {
+        "type": "Suspicious Foreign IP Login",
+        "ip": "203.122.45.12",
+        "user": "guest",
+        "severity": "Medium",
+        "risk_score": 2
+    },
+    {
+        "type": "Multiple Account Access",
+        "ip": "203.122.45.12",
+        "user": [
+            "ritim",
+            "karan",
+            "guest",
+            "admin"
+        ],
+        "severity": "Medium",
+        "risk_score": 2
+    }
+]
